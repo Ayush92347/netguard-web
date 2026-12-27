@@ -1,0 +1,18 @@
+{
+  "name": "NetGuard — Dead-Zone Predictor",
+  "short_name": "NetGuard",
+  "description": "Offline-first predictive cellular dead-zone guard with live GPS look-ahead alerts, radar, and zone logging.",
+  "start_url": "./app.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#060b14",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
